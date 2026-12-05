@@ -37,3 +37,6 @@ body{
         z-index: 2;
     }
 }
+#name{
+    border: 0px;
+}

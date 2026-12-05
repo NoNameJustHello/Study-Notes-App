@@ -1,0 +1,15 @@
+body {
+    display: flex;
+    justify-content: flex-start ;
+    background-color: #26233b;
+}
+textarea{
+    border: none;
+    width: 100% ; 
+    font-size: 50px;
+    height:10%;
+    resize: none;
+    background-color: #A3AABE;
+    /* overflow: none; */
+    outline:none;
+}
